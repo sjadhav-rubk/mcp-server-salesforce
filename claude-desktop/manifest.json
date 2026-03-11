@@ -128,7 +128,7 @@
     "connection_type": {
       "type": "string",
       "title": "Authentication Method",
-      "description": "Choose authentication method: 'User_Password' (username/password with security token), 'OAuth_2.0_Client_Credentials' (Connected App OAuth), or 'Salesforce_CLI' (requires Salesforce CLI)",
+      "description": "Choose authentication method: 'User_Password' (username/password with security token), 'OAuth_2.0_Client_Credentials' (machine-to-machine, requires Run As user), 'OAuth_2.0_Authorization_Code' (browser login, user identity, tokens stored in ~/.salesforce-mcp-tokens.json), or 'Salesforce_CLI' (requires Salesforce CLI installed)",
       "required": true,
       "default": "Salesforce_CLI"
     },

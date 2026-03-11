@@ -18,7 +18,14 @@ export enum ConnectionType {
    * Salesforce CLI authentication using sf org display command
    * Requires Salesforce CLI to be installed and an authenticated org
    */
-  Salesforce_CLI = 'Salesforce_CLI'
+  Salesforce_CLI = 'Salesforce_CLI',
+
+  /**
+   * OAuth 2.0 Authorization Code Flow (browser-based, user identity)
+   * Opens a browser on first run; stores refresh token in ~/.salesforce-mcp-tokens.json
+   * Requires SALESFORCE_CLIENT_ID, SALESFORCE_CLIENT_SECRET, and SALESFORCE_INSTANCE_URL
+   */
+  OAuth_2_0_Authorization_Code = 'OAuth_2.0_Authorization_Code'
 }
 
 /**
